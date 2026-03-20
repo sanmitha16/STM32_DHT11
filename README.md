@@ -1,3 +1,4 @@
+
 # STM32 DHT11 Temperature & Humidity Monitor with I2C LCD
 
 # Project Description
@@ -50,8 +51,8 @@ void delay_us(uint16_t us)
 ```
 
 Explanation :
-a. Timer counter is reset to 0
-b. It counts up in microseconds
+1. Timer counter is reset to 0
+2. It counts up in microseconds
 
 2. DHT11 Start Signal : 
 
@@ -70,9 +71,9 @@ void DHT11_Start(void)
 ```
 
 Explanation :
-a. Pull LOW for 18 ms → wake sensor
-b. Pull HIGH briefly → prepare for response
-c. Switch to input → listen to sensor
+1. Pull LOW for 18 ms → wake sensor
+2. Pull HIGH briefly → prepare for response
+3. Switch to input → listen to sensor
 
 3. Reading Data from DHT11 : 
 
@@ -98,10 +99,10 @@ uint8_t DHT11_Read(void)
 }
 ```
 Explanation :
-a. Reads 8 bits (1 byte)
-b. Timing determines bit value:
-c. Short HIGH → 0
-d. Long HIGH → 1
+1. Reads 8 bits (1 byte)
+2. Timing determines bit value:
+3. Short HIGH → 0
+4. Long HIGH → 1
 
 4. LCD Display Logic : 
 
@@ -116,9 +117,9 @@ lcd_send_string(buffer);
 ```
 
 Explanation :
-a. Formats data into readable strings
-b. Displays temperature on row 1
-c. Displays humidity on row 2
+1. Formats data into readable strings
+2. Displays temperature on row 1
+3. Displays humidity on row 2
 
 ---
 
@@ -129,3 +130,4 @@ c. Displays humidity on row 2
 4. I2C communication with peripheral devices
 5. Writing modular and reusable embedded code
 
+=======
